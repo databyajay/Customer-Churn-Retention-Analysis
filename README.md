@@ -321,13 +321,9 @@ Customer-Churn-Retention-Analysis/
 │
 ├── 05_Project_Documentation/
 │   ├── 01_Project_Overview.pdf
-│   ├── 01_Project_Overview.md
 │   ├── 02_Business_Insights.pdf
-│   ├── 02_Business_Insights.md
 │   ├── 03_Business_Recommendations.pdf
-│   ├── 03_Business_Recommendations.md
 │   ├── 04_Dashboard_Explanation.pdf
-│   └── 04_Dashboard_Explanation.md
 │
 └── README.md
 ```
